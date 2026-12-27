@@ -5,7 +5,7 @@ permalink: /work/
 hide: false
 ---
 
-**Josh Beard** · Manager, Digital Marketing and eCommerce at Cardinal Health · Marketing Automation & Marketing Technology · 12+ Years B2B Experience
+**Josh Beard** · Manager, Digital Marketing and eCommerce · Marketing Automation & Marketing Technology · 12+ Years B2B Experience
 
 &nbsp;
 
