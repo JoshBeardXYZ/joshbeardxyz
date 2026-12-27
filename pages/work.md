@@ -110,7 +110,7 @@ Bachelor of Science in Business Administration, Marketing
 
 &nbsp;
 
-View my <a href="https://joshbeard.xyz/img/other/Josh-Beard-Resume-2025.pdf" title="Josh Beard Resume 2025" target="_blank" rel="noopener noreferrer">Resume</a> for details.
+View my <a href="https://joshbeard.xyz/img/other/Josh-Beard-Resume-2027.pdf" title="Josh Beard Resume 2027" target="_blank" rel="noopener noreferrer">Resume</a> for details.
 
 
 Connect on <a href="https://www.linkedin.com/in/joshbeardxyz/" title="Josh Beard on LinkedIn" target="_blank" rel="noopener noreferrer">LinkedIn</a> for&nbsp;more.
